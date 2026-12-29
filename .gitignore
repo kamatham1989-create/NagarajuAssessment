@@ -1,0 +1,14 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcshareddata/xcschemes/xcschememanagement.plist
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# CocoaPods / SPM / SwiftPM
+.build/
+Packages/
+
+# macOS
+.DS_Store
