@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "account_type": "Current Account",
+    "account_number": "67831234",
+    "balance": "£5,450.00"
+  },
+  {
+    "id": 2,
+    "account_type": "Savings Account",
+    "account_number": "83025678",
+    "balance": "£12,750.00"
+  },
+  {
+    "id": 3,
+    "account_type": "Savings Account",
+    "account_number": "42719012",
+    "balance": "£1,200.00"
+  },
+  {
+    "id": 4,
+    "account_type": "Credit Card",
+    "account_number": "67831234",
+    "balance": "£5,810.00"
+  },
+  {
+    "id": 5,
+    "account_type": "Credit Card",
+    "account_number": "79510234",
+    "balance": "£9,530.00"
+  },
+  {
+    "id": 6,
+    "account_type": "Debit Card",
+    "account_number": "43795102",
+    "balance": "£23,250.00"
+  }
+]

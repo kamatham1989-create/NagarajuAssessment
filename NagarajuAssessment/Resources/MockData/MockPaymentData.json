@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "title": "Electricity Bill",
+    "referenceNumber": "90814512",
+    "dateLabel": "28 Dec 2026",
+    "amount": "£142.50",
+    "status": "completed",
+    "category": "utility"
+  },
+  {
+    "id": 2,
+    "title": "Apartment Rent",
+    "referenceNumber": "55418821",
+    "dateLabel": "01 Jan 2027",
+    "amount": "£1,450.00",
+    "status": "scheduled",
+    "category": "rent"
+  },
+  {
+    "id": 3,
+    "title": "Credit Card Auto-Pay",
+    "referenceNumber": "67831234",
+    "dateLabel": "24 Dec 2026",
+    "amount": "£620.00",
+    "status": "completed",
+    "category": "card"
+  },
+  {
+    "id": 4,
+    "title": "Transfer to Savings",
+    "referenceNumber": "83025678",
+    "dateLabel": "20 Dec 2026",
+    "amount": "£500.00",
+    "status": "completed",
+    "category": "transfer"
+  },
+  {
+    "id": 5,
+    "title": "Broadband Fibre",
+    "referenceNumber": "31907465",
+    "dateLabel": "05 Jan 2027",
+    "amount": "£39.99",
+    "status": "pending",
+    "category": "utility"
+  }
+]
